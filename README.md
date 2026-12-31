@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6d3fd6&height=180&section=header&text=Chanchal%20Prajapati&fontColor=ffffff&fontSize=42" width="100%" alt="Chanchal Prajapati" />
+<p><img src="sphere-banner.svg" width="100%" alt="Chanchal Prajapati. I build web apps and practise problem solving." /></p>
 
 <p align="center">I build web apps and practise problem solving.</p>
 
