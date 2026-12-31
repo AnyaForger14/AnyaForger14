@@ -1,49 +1,40 @@
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-    <img src="assets/banner-light.svg" width="100%" alt="AnyaForger14: web apps and problem solving" />
-  </picture>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=6d3fd6&height=180&section=header&text=Chanchal%20Prajapati&fontColor=ffffff&fontSize=42" width="100%" alt="Chanchal Prajapati" />
 
-<p>
+<p align="center">I build web apps and practise problem solving.</p>
+
+<p align="center">
   <a href="https://github.com/AnyaForger14"><img src="https://img.shields.io/badge/GitHub-6d3fd6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-6d3fd6?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/YOUR-LEETCODE-ID/"><img src="https://img.shields.io/badge/LeetCode-6d3fd6?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
 </p>
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-code-dark.svg" />
-    <img src="assets/stack-code-light.svg" width="410" alt="Python, JavaScript, Git, GitHub" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-web-dark.svg" />
-    <img src="assets/stack-web-light.svg" width="410" alt="MongoDB, Express, Angular, Node.js" />
-  </picture>
+<h3 align="center">Tech Stack</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-f4f0ff?style=flat-square&logo=python&logoColor=6d3fd6" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-f4f0ff?style=flat-square&logo=javascript&logoColor=6d3fd6" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/MongoDB-f4f0ff?style=flat-square&logo=mongodb&logoColor=6d3fd6" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Express-f4f0ff?style=flat-square&logo=express&logoColor=6d3fd6" alt="Express" />
+  <img src="https://img.shields.io/badge/Angular-f4f0ff?style=flat-square&logo=angular&logoColor=6d3fd6" alt="Angular" />
+  <img src="https://img.shields.io/badge/Node.js-f4f0ff?style=flat-square&logo=nodedotjs&logoColor=6d3fd6" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Git-f4f0ff?style=flat-square&logo=git&logoColor=6d3fd6" alt="Git" />
 </p>
 
-<p>
-  <a href="https://github.com/AnyaForger14/chatshare">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/work-chatshare-dark.svg" />
-      <img src="assets/work-chatshare-light.svg" width="410" alt="chatshare: image sharing app" />
-    </picture>
-  </a>
-  <a href="https://github.com/AnyaForger14/DSA-solutions">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/work-dsa-dark.svg" />
-      <img src="assets/work-dsa-light.svg" width="410" alt="DSA-solutions: LeetCode in Python" />
-    </picture>
-  </a>
-</p>
+<h3 align="center">Projects</h3>
+<table align="center">
+  <tr>
+    <td width="50%">
+      <h4><a href="https://github.com/AnyaForger14/chatshare">chatshare ↗</a></h4>
+      <p>A full-stack image sharing social media app.</p>
+      <sub>MongoDB · Express · Angular · Node.js</sub>
+    </td>
+    <td width="50%">
+      <h4><a href="https://github.com/AnyaForger14/DSA-solutions">DSA-solutions ↗</a></h4>
+      <p>My solutions to LeetCode problems.</p>
+      <sub>Python · Data structures · Algorithms</sub>
+    </td>
+  </tr>
+</table>
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnyaForger14/AnyaForger14/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/AnyaForger14/AnyaForger14/output/snake.svg" width="100%" alt="Contribution snake" />
-  </picture>
-</p>
-
-<p>
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=AnyaForger14&label=Profile+views&color=6d3fd6" alt="Profile views" />
 </p>
