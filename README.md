@@ -1,27 +1,15 @@
-# Hi, I'm Chanchal Prajapati 👋
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" /><img src="assets/banner-light.svg" width="100%" alt="AnyaForger14: web apps and problem solving" /></picture></p>
 
-Python | DSA | AI & Open Source | Learning by building
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-code-dark.svg" /><img src="assets/stack-code-light.svg" width="410" alt="Python, JavaScript, Git, GitHub" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-web-dark.svg" /><img src="assets/stack-web-light.svg" width="410" alt="MongoDB, Express, Angular, Node.js" /></picture>
+</p>
 
-I'm a developer from Bhopal, learning AI engineering and contributing to open source.
+<p>
+  <a href="https://github.com/AnyaForger14/chatshare"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-chatshare-dark.svg" /><img src="assets/work-chatshare-light.svg" width="410" alt="chatshare: image sharing app" /></picture></a>
+  <a href="https://github.com/AnyaForger14/DSA-solutions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-dsa-dark.svg" /><img src="assets/work-dsa-light.svg" width="410" alt="DSA-solutions: LeetCode in Python" /></picture></a>
+</p>
 
-## 🛠️ Skills
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnyaForger14/AnyaForger14/output/snake-dark.svg" /><img src="https://raw.githubusercontent.com/AnyaForger14/AnyaForger14/output/snake.svg" width="100%" alt="Contribution snake" /></picture></p>
 
-- **Languages:** Python, JavaScript, HTML, CSS
-- **Stack:** MEAN (MongoDB, Express, Angular, Node.js)
-- **Problem solving:** Data structures and algorithms (LeetCode)
-- **Currently learning:** AI engineering, open-source workflows (Git, PRs, issues)
-
-## 🚀 Projects
-
-- [chatshare](https://github.com/chanchalprajapati1457-design/chatshare): full-stack image sharing social media app built with the MEAN stack
-- [DSA-solutions](https://github.com/chanchalprajapati1457-design/DSA-solutions): my Python solutions to LeetCode problems
-
-## 🌱 Open Source
-
-- Made 2 merged pull requests to first-contributions (learning Git and the PR workflow)
-- Exploring Python security tooling and AI projects
-
-## 📫 Connect
-
-- LinkedIn: [chanchal-prajapati](https://www.linkedin.com/in/chanchal-prajapati)
-- Coding profiles: [CodeChef](https://www.codechef.com/users/anya_algo) | [LeetCode](https://leetcode.com/u/pwCFqvRnsx/) | [HackerEarth](https://hackerearth.com/@chanchalrprajapati1457/)
+<p><img src="https://komarev.com/ghpvc/?username=AnyaForger14&label=Profile+views&color=6d3fd6" alt="Profile views" /></p>
