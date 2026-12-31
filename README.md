@@ -34,6 +34,17 @@
     </td>
   </tr>
 </table>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AnyaForger14&theme=default&ring=6d3fd6&fire=6d3fd6&currStreakLabel=6d3fd6" alt="Total contributions and streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnyaForger14&bg_color=ffffff&color=6d3fd6&line=6d3fd6&point=241c3d&hide_border=true" width="100%" alt="Recent activity graph" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AnyaForger14/AnyaForger14/output/snake.svg" width="100%" alt="Contribution snake" />
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=AnyaForger14&label=Profile+views&color=6d3fd6" alt="Profile views" />
